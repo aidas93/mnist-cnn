@@ -1,4 +1,4 @@
-# 🖥️ MNIST Digit Classification with CNN (Keras)
+# MNIST Digit Classification with CNN (Keras)
 
 ## Overview
 Implementation of a **Convolutional Neural Network (CNN)** using **TensorFlow/Keras** to classify handwritten digits from the **MNIST dataset**.  
